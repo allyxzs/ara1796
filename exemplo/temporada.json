@@ -1,0 +1,74 @@
+{
+  "athlete": "Marina (fictional)",
+  "start": "2026-09-07",
+  "weeks": 44,
+  "reference": "2026-12-18",
+  "events": [
+    {
+      "name": "Base camp",
+      "date": "2026-09-14",
+      "type": "training",
+      "intensity": 6
+    },
+    {
+      "name": "Regional meet",
+      "date": "2026-10-17",
+      "type": "competition",
+      "intensity": 7
+    },
+    {
+      "name": "Strength block review",
+      "date": "2026-11-07",
+      "type": "key",
+      "intensity": 5
+    },
+    {
+      "name": "Winter break",
+      "date": "2026-12-21",
+      "type": "break",
+      "intensity": 1
+    },
+    {
+      "name": "Indoor opener",
+      "date": "2027-01-16",
+      "type": "competition",
+      "intensity": 7
+    },
+    {
+      "name": "National trials",
+      "date": "2027-03-13",
+      "type": "peak",
+      "intensity": 10
+    },
+    {
+      "name": "Spring camp",
+      "date": "2027-04-05",
+      "type": "training",
+      "intensity": 8
+    },
+    {
+      "name": "Spring break",
+      "date": "2027-04-26",
+      "type": "break",
+      "intensity": 1
+    },
+    {
+      "name": "Continental cup",
+      "date": "2027-05-22",
+      "type": "peak",
+      "intensity": 10
+    },
+    {
+      "name": "Selection deadline",
+      "date": "2027-06-05",
+      "type": "key",
+      "intensity": 6
+    },
+    {
+      "name": "Summer break",
+      "date": "2027-06-28",
+      "type": "break",
+      "intensity": 1
+    }
+  ]
+}
